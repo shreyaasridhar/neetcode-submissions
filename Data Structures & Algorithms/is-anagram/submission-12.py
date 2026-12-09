@@ -1,0 +1,8 @@
+class Solution:
+    def isAnagram(self, s: str, t: str) -> bool:
+        hash_s, hash_t = defaultdict(int), defaultdict(int)
+        for i in s:
+            hash_s[i] += 1
+        for i in t:
+            hash_t[i] += 1
+        return hash_s == hash_t
